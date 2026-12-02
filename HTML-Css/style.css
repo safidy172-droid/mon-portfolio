@@ -1,0 +1,279 @@
+
+* {
+    box-sizing: border-box;
+    
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgba(255, 165, 0, 0.25); 
+    line-height: 1.6;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+ a:hover {
+    text-decoration: underline;
+ }
+
+ img {
+    max-width: 100%;
+    display: block;
+ }
+/* En-tête*/
+.entete{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 5%;
+    background-color: #fff;
+}
+.identite{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+.identite img{
+    width: 65px;
+    margin: 10px;
+}
+.identite h1,
+.identite p{
+    margin: 0;
+}
+.identite h1{
+    color: #ff9800;
+}
+.identite p{
+    font-size: 12px;
+}
+
+nav ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    
+}
+nav a{
+    font-weight: bold;
+    color: #000;
+      
+}
+
+nav a:hover{
+    text-decoration: none;
+    color: #ff9800;
+}
+
+
+.banniere{
+    display: flex;
+    min-height: 300px;
+    align-items: center;
+    padding: 35px 5%;
+    color:#fff;
+    background: 
+        linear-gradient(90deg,
+        rgba(0,45,85, 0.85),
+        rgba(0, 45, 85, 0.1)),
+        url("images/images.jpg") center / cover;
+
+}
+.texte-banniere{
+    max-width: 600px;
+}
+.texte-banniere h1{
+    font-size: 36px;
+    line-height: 1.2;
+
+}
+.bouton{
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    color: #000;
+    background-color: #ff9800;
+    border-radius: 10px;
+    transition: .4s ease;
+}   
+.bouton:hover{
+    text-decoration: none;
+    background-color: #fff;
+    
+}
+
+.contenu {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+    padding: 25px 4%;
+}
+
+.destinations  h2{
+    color:#07549a ; 
+    text-align: center;  
+}
+.cartes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    
+}
+.carte{
+    min-width: 0;
+}
+.carte figure {
+    margin: 0;
+    
+}
+.carte img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.carte h3{
+    font-size: 12px;
+    color: #07549a;
+    margin-bottom: 5px;
+}
+.carte p{
+    margin-top: 0;
+    font-family: 'Times New Roman';
+}
+.btn{
+    border: 1px solid #ff9800;
+    border-radius: 5px;
+    background-color: #ff9800;
+    padding: 4px;
+    font-family: Arial, sans-serif;
+    
+    
+}
+
+.btn:hover{
+    background-color: #fff;
+    text-decoration: none;
+}
+
+.barre-laterale{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.formulaire{
+    padding: 15px;
+    background-color: #000;
+    border-radius: 8px;
+    border: 2px solid #ff9800;   
+}
+.formulaire h3{
+    margin-top: 0;
+    color: #ff9800;
+    text-align: center;
+    text-decoration: underline;
+}
+.formulaire p{
+    color: #fff;
+}
+.formulaire label{
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+
+}
+.formulaire input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.formulaire button{
+    background-color: #fff;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3 s ease-in-out;
+}
+.formulaire button:hover{
+    background-color: #ff9800;
+}
+
+.pied-page{
+    padding: 25px 4% 10px;
+    color: white;
+    background-color: #07549a;
+}
+.colonnes-pied{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.pied-page h2,
+.pied-page h3{
+    margin-top: 0;
+}
+
+.pied-page a{
+    color: #fff;
+    
+}
+.pied-page nav ul{
+    flex-direction: column;
+    gap: 5px;
+    
+    
+    
+
+}
+.pied-page address{
+    font-style: normal;
+}
+.copyright{
+    margin-top: 25px;
+    padding-top: 10px;
+    text-align: center;
+    border-top: 1px solid #41617d;
+}
+@media (max-width: 900px) {
+    .entete {
+        flex-direction: column;
+    }
+
+    .contenu {
+        grid-template-columns: 1fr;
+    }
+
+    .cartes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .colonnes-pied {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .cartes,
+    .colonnes-pied {
+        grid-template-columns: 1fr;
+    }
+
+    .texte-banniere h1 {
+        font-size: 28px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+}
+

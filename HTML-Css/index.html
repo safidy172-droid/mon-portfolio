@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voyage & Decouverte</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome-free-7.1.0-web/css/all.css">
+</head>
+<body>
+    <header class="entete">
+        <div class="identite">
+            <img src="images/logo.png" alt="Logo du site"> 
+            <div>
+                <h1>Voyage & Decouverte</h1>
+                <p>Rester c'est exister , mais voyager c'est vivre !</p>
+            </div>
+        </div>
+        <nav aria-label="Navigation principale">            
+            <ul>
+                <li><a href="#accueil"> Accueil</a></li>
+                <li><a href="#apropos"> A propos</a></li>
+                <li><a href="#destination">Destination</a></li>
+                <li><a href="#contact"> Contact</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+    <main>
+        <section id="accueil" class="banniere">
+            <div class="texte-banniere">
+                <h1>Bienvenue à Madagascar, la Grande Île aux mille merveilles !</h1>
+                <p> Terre de contrastes et de rencontres, Madagascar mêle traditions vivantes, saveurs épicées et merveilles naturelles.</p>
+                <a href="#reservation" class="bouton">
+                    reserver un voyage
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <div class="contenu">
+            <section id="destinations" class="destinations">
+                <h2>Choisir vos destinations <i class="fa fa-car"></i></h2>
+                <div class="cartes">
+                    <article class="carte">
+                        <figure>
+                            <img src="images/Allée de baobab.jpg"
+                            alt="Allée des Baobabs Du Morondava">
+                        </figure>
+                        <h3>Allée des Baobabs</h3>
+                        <p>
+                            C'est l'un des rares endroits au monde,
+                            où un simple coucher de soleil devient un souvenir pour la vie.  
+                        </p>
+                        <a href="#conseil" class="btn">
+                            Réserver
+                        </a>
+                    </article>
+
+                    <article class="carte">
+                        <figure>
+                            <img src="images/nosy be.jpg"
+                            alt="Plage de Nosy be">
+                        </figure>
+                        <h3>Plages de nosy be</h3>
+                        <p>
+                        Laissez le stress derrière vous et mettez le cap sur Nosy Be,
+                        l'île aux parfums où le temps s'arrête. 
+                        </p>
+                        <a href="#conseil" class="btn">
+                            Réserver
+                        </a>
+                    </article>
+
+                    <article class="carte">
+                        <figure>
+                            <img src="images/tsingy de Bemaraha.jpg"
+                            alt="Tsingy de Bemaraha">
+                        </figure>
+                        <h3>Tsingy de Bemaraha</h3>
+                        <p>
+                            Traversez des ponts suspendus, explorez des canyons ,
+                            grimpez au sommet de cathédrales de calcaire 
+                        </p>
+                        <a href="#conseil" class="btn">
+                            Réserver
+                        </a>
+                    </article>
+
+                </div>
+            </section>
+            <aside class="barre-laterale">
+                <section class="formulaire">
+                    <h3>contactez-nous</h3> 
+                    <p>
+                        Si vous êtes chaud à découvrir la belle vue de Madagascar,
+                        n'ésiter pas de nous contacter
+                    </p>
+                    <form action="#" method="post">
+                        <label for="email">Votre adresse e-mail</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="azerty@gmail.com" required>
+                        <label for="message">Envoyer un message</label>
+                        <input type="message" id="message" name="message"
+                            placeholder="Envoyer votre message" required>
+                        <button type="submit">Envoyer</button>
+
+
+                    </form>
+                </section>
+            </aside>
+        </div>
+    </main>
+    <footer class="pied-page">
+        <div class="colonnes-pied">
+
+            <section id="apropos">
+                <h2>Voyage & découverte</h2>
+                <p>
+                    rester c'est exister mais voyager c'est vivre.
+                </p>
+            </section>
+            <nav aria-label="pied du page">
+                <h3>Liens utiles</h3>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#Apropos">A propos</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#contact">contact</a></li>
+                </ul>
+
+            </nav>
+
+            <address id="contact">
+                <h3>contact</h3>
+               <i class="fa fa-location"></i> Antananarivo, Madagascar <br>
+               <i class="fa fa-phone"></i> Téléphone : +261 32 80 142 79 <br>
+                <i class="fa fa-envelope"></i> Email: voyage@decouverte.mg
+
+            </address>
+
+            <section>
+                <p> Explorez de nouveaux horizons et préparez votre prochain départ.</p>
+            </section>   
+        </div>
+        <p class="copyright">
+            <small>
+                &copy 2026 Voyage & Découverte | all right reserved
+            </small>
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
